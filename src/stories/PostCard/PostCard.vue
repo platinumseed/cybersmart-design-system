@@ -1,5 +1,5 @@
 <template>
-	<div class="c-post-card flex max-md:flex-col gap-8">
+	<div class="c-post-card flex max-xl:flex-col gap-8">
 		<div class="lg:w-[260px] shrink-0">
 			<img class="rounded-3xl w-full object-fill" :src="image" alt="">
 		</div>
